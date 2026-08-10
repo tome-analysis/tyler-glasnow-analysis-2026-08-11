@@ -8,7 +8,7 @@ MLB選手タイラー・グラスノーの2016年〜2025年の投手データを
 ## note記事
 
 分析内容の詳細はこちら：
-
+https://note.com/tome_baseball/n/n4b38b06ed873?app_launch=false
 
 ## 使用技術
 
